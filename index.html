@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>百人一首 読み上げ</title>
+   <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="container">
+  <h1>百人一首 読み上げ</h1>
+
+  <div class="controls">
+    <button id="startBtn">▶ 開始</button>
+    <button id="nextBtn" disabled>⏭ 次の歌</button>
+    <button id="pauseBtn" disabled>⏸ 一時停止</button>
+    <button id="resumeBtn" disabled>▶ 再開</button>
+  </div>
+
+  <div class="options">
+    <label>
+      <input type="checkbox" id="noRepeat" checked>
+      読んだ歌は除外する
+    </label>
+
+    <label>
+      <input type="checkbox" id="autoNext">
+      自動で次の歌へ
+    </label>
+
+    <label>
+      開始前無音（配置時間）
+      <select id="prepTime">
+        <option value="0">なし</option>
+        <option value="15">15秒</option>
+        <option value="30" selected>30秒</option>
+        <option value="60">60秒</option>
+      </select>
+    </label>
+  </div>
+
+  <p class="status">
+    残り <span id="remain">100</span> 首
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
